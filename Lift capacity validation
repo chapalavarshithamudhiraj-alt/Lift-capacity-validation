@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    int people;
+    printf("Enter number of people: ");
+    scanf("%d", &people);
+
+    if (people <= 8)
+        printf("Lift allowed");
+    else
+        printf("Over capacity");
+    return 0;
+}
